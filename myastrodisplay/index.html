@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en" data-i18n-title="display.title">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MyAstroDisplay setup - MyAstroBoard</title>
+    <meta name="description" content="Install and set up MyAstroDisplay, the desk screen for MyAstroBoard, from your browser: flash the firmware, connect it to Wi-Fi and to your server, then pair it." />
+    <meta property="og:title" content="MyAstroDisplay setup - MyAstroBoard" />
+    <meta property="og:description" content="Install and set up MyAstroDisplay, the desk screen for MyAstroBoard, from your browser." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://myastroboard.org/myastrodisplay/" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="MyAstroDisplay setup - MyAstroBoard" />
+    <meta name="twitter:description" content="Install and set up MyAstroDisplay, the desk screen for MyAstroBoard, from your browser." />
+    <link rel="canonical" href="https://myastroboard.org/myastrodisplay/" />
+    <link rel="icon" type="image/svg+xml" href="../static/favicon/favicon.svg" />
+    <link rel="stylesheet" href="../static/css/styles.css" />
+    <link rel="stylesheet" href="../static/css/bootstrap-icons.min.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="site-bg" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container nav-wrapper">
+        <a href="../" class="brand"><img src="../static/favicon/favicon.svg" alt="" aria-hidden="true" width="24" height="24" /><span>MyAstroBoard</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+          <a href="../features/" data-i18n="nav.features">Features</a>
+          <a href="../pricing/" data-i18n="nav.pricing">Pricing</a>
+          <a href="../docs/" data-i18n="nav.docs_short">Docs</a>
+          <a href="https://github.com/myastroboard/myastroboard" target="_blank" rel="noreferrer noopener"><i class="bi bi-github" aria-hidden="true"></i> GitHub</a>
+          <div class="lang-picker">
+            <select id="lang-select" aria-label="Select language" data-i18n-aria-label="nav.lang_label">
+              <option value="en">EN</option>
+              <option value="fr">FR</option>
+              <option value="pt">PT</option>
+              <option value="it">IT</option>
+              <option value="de">DE</option>
+              <option value="es">ES</option>
+            </select>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="container section installer">
+      <p class="eyebrow" data-i18n="display.eyebrow">MyAstroDisplay</p>
+      <h1 data-i18n="display.h1">Set up your MyAstroDisplay screen.</h1>
+      <p class="hero-copy" data-i18n="display.intro">A small desk screen that shows your MyAstroBoard at a glance. Everything happens on this page: install the firmware, connect the screen to your Wi-Fi and to your server, then pair it. Nothing to install on your computer.</p>
+
+      <div class="installer-needs">
+        <h2 data-i18n="display.needs_h2">What you need</h2>
+        <ul>
+          <li><i class="bi bi-display" aria-hidden="true"></i> <span data-i18n="display.need_board">A Waveshare ESP32-S3-Touch-LCD-1.54 board.</span></li>
+          <li><i class="bi bi-usb-plug" aria-hidden="true"></i> <span data-i18n="display.need_cable">A USB-C cable that carries data, not only power.</span></li>
+          <li><i class="bi bi-browser-chrome" aria-hidden="true"></i> <span data-i18n="display.need_browser">Chrome or Edge on a computer (Windows, macOS, Linux or ChromeOS).</span></li>
+          <li><i class="bi bi-server" aria-hidden="true"></i> <span data-i18n="display.need_server">A MyAstroBoard server where an administrator turned MyAstroDisplay on, and its address: My settings, My screens, copy button.</span></li>
+        </ul>
+      </div>
+
+      <p class="installer-unsupported" id="installer-unsupported" hidden data-i18n="display.unsupported">This browser cannot talk to USB devices. Open this page in Chrome or Edge on a computer. Without one, a screen that is already installed can be set up from a phone through its own Wi-Fi network (see Help below).</p>
+
+      <div class="steps-list installer-steps">
+        <div class="step-item">
+          <div class="step-num">1</div>
+          <div class="step-content">
+            <h2 class="step-title" data-i18n="display.step1_h2">Install the firmware</h2>
+            <p data-i18n="display.step1_p">Plug the screen into this computer, click Install and pick its port in the list (it usually shows as "USB JTAG/serial debug unit"). The screen is erased, then the latest firmware is written: about a minute.</p>
+            <esp-web-install-button manifest="https://myastroboard.github.io/myastrodisplay/firmware/manifest.json">
+              <button slot="activate" class="btn btn-primary" type="button"><i class="bi bi-usb-plug" aria-hidden="true"></i> <span data-i18n="display.install_button">Install</span></button>
+              <span slot="unsupported" data-i18n="display.unsupported_short">Your browser cannot install: use Chrome or Edge on a computer.</span>
+              <span slot="not-allowed" data-i18n="display.not_allowed">This page must be opened over HTTPS to install.</span>
+            </esp-web-install-button>
+          </div>
+        </div>
+
+        <div class="step-item">
+          <div class="step-num">2</div>
+          <div class="step-content">
+            <h2 class="step-title" data-i18n="display.step2_h2">Connect it to your Wi-Fi</h2>
+            <p data-i18n="display.step2_p">When the install is done, the same window offers to connect to Wi-Fi: pick your network and type its password. Once the window shows the screen's name, close it with the cross at the top right: this page moves on to step 3. Already installed? Click Install again: the window then offers to change the Wi-Fi without erasing anything.</p>
+          </div>
+        </div>
+
+        <div class="step-item">
+          <div class="step-num">3</div>
+          <div class="step-content">
+            <h2 class="step-title" data-i18n="display.step3_h2">Give it your MyAstroBoard address</h2>
+            <p data-i18n="display.step3_p">Paste the address copied from MyAstroBoard, My settings, My screens, then click Send. The screen checks that your server answers. If the browser asks for a port again, pick the screen's.</p>
+            <form class="installer-form" id="server-form" novalidate>
+              <label for="server-address" data-i18n="display.server_label">MyAstroBoard address</label>
+              <div class="installer-row">
+                <input id="server-address" name="server" type="url" inputmode="url" autocomplete="url" spellcheck="false" maxlength="200" placeholder="http://192.168.1.20:5000" required />
+                <button class="btn btn-primary" type="submit" id="server-send"><i class="bi bi-hdd-network" aria-hidden="true"></i> <span data-i18n="display.server_button">Send</span></button>
+              </div>
+              <p class="installer-hint" data-i18n="display.server_hint">Plain http:// is accepted only for an address on your home network (192.168.x.x, 10.x.x.x, 172.16-31.x.x or .local); anything else needs https://.</p>
+              <p class="installer-status" id="server-status" role="status" aria-live="polite" hidden></p>
+            </form>
+          </div>
+        </div>
+
+        <div class="step-item">
+          <div class="step-num">4</div>
+          <div class="step-content">
+            <h2 class="step-title" data-i18n="display.step4_h2">Pair it</h2>
+            <p data-i18n="display.step4_p">The screen now shows a 6-digit code. In MyAstroBoard, open My settings, My screens, and type that code. A few seconds later the screen shows tonight's sky. You can unplug it from the computer and plug it into any USB charger.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="installer-help">
+        <h2 data-i18n="display.help_h2">Help</h2>
+        <h3 data-i18n="display.help_portal_h3">No Chrome or Edge, or a new Wi-Fi network</h3>
+        <p data-i18n="display.help_portal_p">A screen that cannot reach its Wi-Fi opens its own network, MyAstroDisplay-xxxx, after two minutes, and shows its password and a QR code. Scan it with your phone: a page asks for your Wi-Fi and your MyAstroBoard address. To open it at any time, hold the button that moves to the next screen for 3 seconds.</p>
+        <h3 data-i18n="display.help_port_h3">The screen does not show up in the port list</h3>
+        <p data-i18n="display.help_port_p">Try another cable (many only carry power) and another USB port. Close any other program using the screen, such as a serial monitor, or another tab of this page.</p>
+        <h3 data-i18n="display.help_reset_h3">Start again from scratch</h3>
+        <p data-i18n="display.help_reset_p">Hold the BOOT button for 10 seconds: the screen forgets its Wi-Fi, server and pairing. Installing the firmware again (step 1) does the same.</p>
+        <div class="cta-row installer-links">
+          <a class="btn btn-secondary" href="https://github.com/myastroboard/myastrodisplay" target="_blank" rel="noreferrer noopener"><i class="bi bi-github" aria-hidden="true"></i> <span data-i18n="display.link_code">Source code and documentation</span></a>
+          <a class="btn btn-secondary" href="https://github.com/myastroboard/myastrodisplay/releases" target="_blank" rel="noreferrer noopener"><i class="bi bi-tag" aria-hidden="true"></i> <span data-i18n="display.link_releases">Releases</span></a>
+          <a class="btn btn-secondary" href="https://github.com/myastroboard/myastrodisplay/issues" target="_blank" rel="noreferrer noopener"><i class="bi bi-bug" aria-hidden="true"></i> <span data-i18n="display.link_issue">Report a problem</span></a>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer" aria-label="Site footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <strong>MyAstroBoard</strong>
+            <p data-i18n="footer.tagline">Self-hosted astronomy dashboard for astrophotographers and space enthusiasts.</p>
+          </div>
+          <div class="footer-col">
+            <h4 data-i18n="footer.nav_heading">Navigation</h4>
+            <a href="../" data-i18n="footer.home">Home</a>
+            <a href="../pricing/" data-i18n="nav.pricing">Pricing</a>
+            <a href="../docs/" data-i18n="nav.docs">Documentation</a>
+          </div>
+          <div class="footer-col">
+            <h4 data-i18n="footer.project_heading">Project</h4>
+            <a href="https://github.com/myastroboard/myastroboard" target="_blank" rel="noreferrer noopener"><i class="bi bi-github" aria-hidden="true"></i> <span data-i18n="footer.github">GitHub</span></a>
+            <a href="https://hub.docker.com/r/myastroboard/myastroboard" target="_blank" rel="noreferrer noopener"><i class="bi bi-box-seam" aria-hidden="true"></i> <span data-i18n="footer.docker_hub">Docker Hub</span></a>
+            <a href="https://demo.myastroboard.org/" target="_blank" rel="noreferrer noopener"><i class="bi bi-display" aria-hidden="true"></i> <span data-i18n="footer.demo">Live Demo</span></a>
+          </div>
+          <div class="footer-col">
+            <h4 data-i18n="footer.legal_heading">Legal</h4>
+            <a href="../privacy/" data-i18n="nav.privacy">Privacy Policy</a>
+            <a href="https://github.com/myastroboard/myastroboard/blob/main/LICENSE" target="_blank" rel="noreferrer noopener"><span data-i18n="footer.agpl_license">AGPL-3.0</span> <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span class="js-copyright"></span>
+          <span><span data-i18n="footer.licensed_under">Licensed under</span> <a href="https://www.gnu.org/licenses/agpl-3.0.html" target="_blank" rel="noreferrer">AGPL-3.0</a></span>
+        </div>
+      </div>
+    </footer>
+
+    <div id="cookie-banner" class="cookie-banner is-hidden" role="region" aria-label="Cookie consent notice">
+      <div class="container cookie-inner">
+        <p class="cookie-text" data-i18n-html="cookie.text_subpage">This website does not use tracking cookies. We use localStorage to save your preference only. <a href="../privacy/">Privacy Policy</a>.</p>
+        <div class="cookie-actions">
+          <button id="cookie-decline" class="cookie-btn cookie-btn--decline" type="button" data-i18n="cookie.decline">Decline optional</button>
+          <button id="cookie-accept" class="cookie-btn cookie-btn--accept" type="button" data-i18n="cookie.accept">Got it</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="../static/js/translations.js" defer></script>
+    <script src="../static/js/i18n.js" defer></script>
+    <script src="../static/js/site.js" defer></script>
+    <script type="module" src="../static/vendor/esp-web-tools/10.5.2/install-button.js"></script>
+    <script src="../static/js/myastrodisplay.js" defer></script>
+  </body>
+</html>
