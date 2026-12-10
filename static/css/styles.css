@@ -1441,3 +1441,40 @@ li + li {
 .installer-help .installer-links {
   margin-top: 1.5rem;
 }
+
+.installer-views {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.2rem;
+  margin: 2rem 0 0;
+}
+
+.installer-views figure {
+  margin: 0;
+}
+
+.installer-views img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+}
+
+.installer-views figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--text-soft);
+}
+
+.installer-views-note {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin: 0.8rem 0 0;
+}
+
+@media (max-width: 840px) {
+  .installer-views {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
