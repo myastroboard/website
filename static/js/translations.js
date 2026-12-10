@@ -25,7 +25,8 @@
       "github": "GitHub",
       "docker_hub": "Docker Hub",
       "demo": "Live Demo",
-      "agpl_license": "AGPL-3.0 License"
+      "agpl_license": "AGPL-3.0 License",
+      "myastrodisplay": "MyAstroDisplay"
     },
     "cookie": {
       "text": "This website does not use tracking cookies or analytics scripts. We use <strong>localStorage</strong> to save your cookie preference on your device only. See our <a href=\"privacy/\">Privacy Policy</a> for details.",
@@ -491,7 +492,14 @@
       "error_disabled": "No MyAstroDisplay service at this address. Check the address, and that an administrator turned MyAstroDisplay on in MyAstroBoard.",
       "error_not_myastroboard": "Something answered, but it is not MyAstroBoard. Check the address.",
       "error_api_unsupported": "This MyAstroBoard and this firmware do not speak the same version: update MyAstroBoard, or install the latest firmware (step 1).",
-      "error_http": "MyAstroBoard answered with an error ({code}). Check the address and try again."
+      "error_http": "MyAstroBoard answered with an error ({code}). Check the address and try again.",
+      "view_now": "Now: tonight's verdict, score and sky",
+      "view_hourly": "Hour by hour, with the best window",
+      "view_tonight": "Tonight's events, with a countdown",
+      "view_plan": "Your Plan My Night, as it runs",
+      "view_iss": "An animation for each event, here an ISS pass",
+      "view_moon": "The Moon beside Jupiter",
+      "views_note": "The real screens, drawn from made-up data for Roswell, New Mexico."
     }
   },
   "fr": {
@@ -518,7 +526,8 @@
       "github": "GitHub",
       "docker_hub": "Docker Hub",
       "demo": "Démo en ligne",
-      "agpl_license": "Licence AGPL-3.0"
+      "agpl_license": "Licence AGPL-3.0",
+      "myastrodisplay": "MyAstroDisplay"
     },
     "cookie": {
       "text": "Ce site n'utilise ni cookies de suivi ni scripts d'analyse. Nous utilisons <strong>localStorage</strong> uniquement pour enregistrer votre préférence concernant les cookies sur votre appareil. Consultez notre <a href=\"privacy/\">Politique de confidentialité</a> pour plus de détails.",
@@ -984,7 +993,14 @@
       "error_disabled": "Pas de service MyAstroDisplay à cette adresse. Vérifiez l'adresse, et qu'un administrateur a activé MyAstroDisplay dans MyAstroBoard.",
       "error_not_myastroboard": "Quelque chose a répondu, mais ce n'est pas MyAstroBoard. Vérifiez l'adresse.",
       "error_api_unsupported": "Ce MyAstroBoard et ce firmware ne parlent pas la même version : mettez à jour MyAstroBoard, ou installez le dernier firmware (étape 1).",
-      "error_http": "MyAstroBoard a répondu par une erreur ({code}). Vérifiez l'adresse et réessayez."
+      "error_http": "MyAstroBoard a répondu par une erreur ({code}). Vérifiez l'adresse et réessayez.",
+      "view_now": "Maintenant : le verdict de la nuit, le score et le ciel",
+      "view_hourly": "Heure par heure, avec le meilleur créneau",
+      "view_tonight": "Les événements de la nuit, avec un compte à rebours",
+      "view_plan": "Votre Plan My Night, pendant qu'il se déroule",
+      "view_iss": "Une animation pour chaque événement, ici un passage de l'ISS",
+      "view_moon": "La Lune à côté de Jupiter",
+      "views_note": "Les vrais écrans, dessinés avec des données fictives pour Roswell, au Nouveau-Mexique."
     }
   },
   "pt": {
@@ -1011,7 +1027,8 @@
       "github": "GitHub",
       "docker_hub": "Docker Hub",
       "demo": "Demo online",
-      "agpl_license": "Licença AGPL-3.0"
+      "agpl_license": "Licença AGPL-3.0",
+      "myastrodisplay": "MyAstroDisplay"
     },
     "cookie": {
       "text": "Este site não utiliza cookies de rastreamento nem scripts de analytics. Usamos <strong>localStorage</strong> apenas para guardar a sua preferência de cookies no seu dispositivo. Consulte a nossa <a href=\"privacy/\">Política de Privacidade</a> para mais detalhes.",
@@ -1477,7 +1494,14 @@
       "error_disabled": "Nenhum serviço MyAstroDisplay neste endereço. Verifique o endereço, e se um administrador ativou o MyAstroDisplay no MyAstroBoard.",
       "error_not_myastroboard": "Algo respondeu, mas não é o MyAstroBoard. Verifique o endereço.",
       "error_api_unsupported": "Este MyAstroBoard e este firmware não falam a mesma versão: atualize o MyAstroBoard ou instale o firmware mais recente (passo 1).",
-      "error_http": "O MyAstroBoard respondeu com um erro ({code}). Verifique o endereço e tente de novo."
+      "error_http": "O MyAstroBoard respondeu com um erro ({code}). Verifique o endereço e tente de novo.",
+      "view_now": "Agora: o veredicto da noite, a pontuação e o céu",
+      "view_hourly": "Hora a hora, com a melhor janela",
+      "view_tonight": "Os eventos da noite, com contagem decrescente",
+      "view_plan": "O seu Plan My Night, enquanto decorre",
+      "view_iss": "Uma animação para cada evento, aqui uma passagem da ISS",
+      "view_moon": "A Lua ao lado de Júpiter",
+      "views_note": "Os ecrãs reais, desenhados com dados fictícios para Roswell, no Novo México."
     }
   },
   "it": {
@@ -1504,7 +1528,8 @@
       "github": "GitHub",
       "docker_hub": "Docker Hub",
       "demo": "Demo online",
-      "agpl_license": "Licenza AGPL-3.0"
+      "agpl_license": "Licenza AGPL-3.0",
+      "myastrodisplay": "MyAstroDisplay"
     },
     "cookie": {
       "text": "Questo sito non utilizza cookie di tracciamento né script di analytics. Usiamo <strong>localStorage</strong> solo per salvare la tua preferenza sui cookie sul tuo dispositivo. Consulta la nostra <a href=\"privacy/\">Informativa sulla privacy</a> per i dettagli.",
@@ -1970,7 +1995,14 @@
       "error_disabled": "Nessun servizio MyAstroDisplay a questo indirizzo. Controlla l'indirizzo, e che un amministratore abbia attivato MyAstroDisplay in MyAstroBoard.",
       "error_not_myastroboard": "Qualcosa ha risposto, ma non è MyAstroBoard. Controlla l'indirizzo.",
       "error_api_unsupported": "Questo MyAstroBoard e questo firmware non parlano la stessa versione: aggiorna MyAstroBoard o installa il firmware più recente (passo 1).",
-      "error_http": "MyAstroBoard ha risposto con un errore ({code}). Controlla l'indirizzo e riprova."
+      "error_http": "MyAstroBoard ha risposto con un errore ({code}). Controlla l'indirizzo e riprova.",
+      "view_now": "Ora: il verdetto della notte, il punteggio e il cielo",
+      "view_hourly": "Ora per ora, con la finestra migliore",
+      "view_tonight": "Gli eventi della notte, con il conto alla rovescia",
+      "view_plan": "Il tuo Plan My Night, mentre si svolge",
+      "view_iss": "Un'animazione per ogni evento, qui un passaggio della ISS",
+      "view_moon": "La Luna accanto a Giove",
+      "views_note": "Gli schermi reali, disegnati con dati inventati per Roswell, nel Nuovo Messico."
     }
   },
   "de": {
@@ -1997,7 +2029,8 @@
       "github": "GitHub",
       "docker_hub": "Docker Hub",
       "demo": "Live-Demo",
-      "agpl_license": "AGPL-3.0-Lizenz"
+      "agpl_license": "AGPL-3.0-Lizenz",
+      "myastrodisplay": "MyAstroDisplay"
     },
     "cookie": {
       "text": "Diese Website verwendet keine Tracking-Cookies oder Analytics-Skripte. Wir verwenden <strong>localStorage</strong> nur, um deine Cookie-Einstellung auf deinem Gerät zu speichern. Details findest du in unserer <a href=\"privacy/\">Datenschutzerklärung</a>.",
@@ -2463,7 +2496,14 @@
       "error_disabled": "Kein MyAstroDisplay-Dienst unter dieser Adresse. Prüfen Sie die Adresse und ob ein Administrator MyAstroDisplay in MyAstroBoard aktiviert hat.",
       "error_not_myastroboard": "Etwas hat geantwortet, aber es ist nicht MyAstroBoard. Prüfen Sie die Adresse.",
       "error_api_unsupported": "Dieses MyAstroBoard und diese Firmware sprechen nicht dieselbe Version: Aktualisieren Sie MyAstroBoard oder installieren Sie die neueste Firmware (Schritt 1).",
-      "error_http": "MyAstroBoard hat mit einem Fehler geantwortet ({code}). Prüfen Sie die Adresse und versuchen Sie es erneut."
+      "error_http": "MyAstroBoard hat mit einem Fehler geantwortet ({code}). Prüfen Sie die Adresse und versuchen Sie es erneut.",
+      "view_now": "Jetzt: das Urteil der Nacht, die Punktzahl und der Himmel",
+      "view_hourly": "Stunde für Stunde, mit dem besten Zeitfenster",
+      "view_tonight": "Die Ereignisse der Nacht, mit Countdown",
+      "view_plan": "Ihr Plan My Night, während er läuft",
+      "view_iss": "Eine Animation für jedes Ereignis, hier ein ISS-Überflug",
+      "view_moon": "Der Mond neben Jupiter",
+      "views_note": "Die echten Bildschirme, gezeichnet mit erfundenen Daten für Roswell, New Mexico."
     }
   },
   "es": {
@@ -2490,7 +2530,8 @@
       "github": "GitHub",
       "docker_hub": "Docker Hub",
       "demo": "Demo en línea",
-      "agpl_license": "Licencia AGPL-3.0"
+      "agpl_license": "Licencia AGPL-3.0",
+      "myastrodisplay": "MyAstroDisplay"
     },
     "cookie": {
       "text": "Este sitio web no utiliza cookies de seguimiento ni scripts de analytics. Usamos <strong>localStorage</strong> solo para guardar tu preferencia de cookies en tu dispositivo. Consulta nuestra <a href=\"privacy/\">Política de privacidad</a> para más detalles.",
@@ -2956,7 +2997,14 @@
       "error_disabled": "No hay servicio MyAstroDisplay en esta dirección. Comprueba la dirección, y que un administrador haya activado MyAstroDisplay en MyAstroBoard.",
       "error_not_myastroboard": "Algo ha respondido, pero no es MyAstroBoard. Comprueba la dirección.",
       "error_api_unsupported": "Este MyAstroBoard y este firmware no hablan la misma versión: actualiza MyAstroBoard o instala el firmware más reciente (paso 1).",
-      "error_http": "MyAstroBoard ha respondido con un error ({code}). Comprueba la dirección y vuelve a intentarlo."
+      "error_http": "MyAstroBoard ha respondido con un error ({code}). Comprueba la dirección y vuelve a intentarlo.",
+      "view_now": "Ahora: el veredicto de la noche, la puntuación y el cielo",
+      "view_hourly": "Hora a hora, con la mejor ventana",
+      "view_tonight": "Los eventos de la noche, con cuenta atrás",
+      "view_plan": "Tu Plan My Night, mientras se desarrolla",
+      "view_iss": "Una animación para cada evento, aquí un paso de la ISS",
+      "view_moon": "La Luna junto a Júpiter",
+      "views_note": "Las pantallas reales, dibujadas con datos inventados para Roswell, Nuevo México."
     }
   }
 };
