@@ -1309,3 +1309,135 @@ li + li {
     border-radius: var(--radius-sm);
   }
 }
+
+/* =========================================================
+   MYASTRODISPLAY INSTALLER (/myastrodisplay/)
+   ========================================================= */
+.installer-needs,
+.installer-help {
+  margin-top: 2rem;
+  padding: 1.3rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.installer-needs h2,
+.installer-help h2 {
+  font-size: 1.15rem;
+  margin: 0 0 0.6rem;
+}
+
+.installer-needs ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+  color: var(--text-soft);
+}
+
+.installer-needs i {
+  color: var(--accent);
+  margin-right: 0.4rem;
+}
+
+.installer-unsupported {
+  margin-top: 1.5rem;
+  padding: 1rem 1.2rem;
+  border: 1px solid var(--gold);
+  border-radius: var(--radius-sm);
+  background: var(--gold-soft);
+}
+
+.installer-steps {
+  margin-top: 2rem;
+}
+
+.installer-steps .step-title {
+  font-size: 1.05rem;
+  margin: 0 0 0.3rem;
+}
+
+.installer-steps p {
+  color: var(--text-soft);
+  margin: 0 0 0.9rem;
+}
+
+.installer-form label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.installer-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.installer-row input {
+  flex: 1 1 16rem;
+  min-width: 0;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface-strong);
+  color: var(--text);
+  font: inherit;
+}
+
+.installer-row input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.installer-row button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.installer-steps .installer-hint {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin: 0.5rem 0 0;
+}
+
+.installer-status {
+  margin: 0.8rem 0 0;
+  padding: 0.7rem 0.9rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+}
+
+.installer-steps .installer-status.is-busy {
+  color: var(--text-soft);
+  background: var(--surface-soft);
+}
+
+.installer-steps .installer-status.is-ok {
+  color: var(--success);
+  border-color: var(--success);
+  background: var(--success-soft);
+}
+
+.installer-steps .installer-status.is-error {
+  color: var(--gold);
+  border-color: var(--gold);
+  background: var(--gold-soft);
+}
+
+.installer-help h3 {
+  font-size: 0.98rem;
+  margin: 1rem 0 0.2rem;
+}
+
+.installer-help p {
+  color: var(--text-soft);
+  margin: 0;
+}
+
+.installer-help .installer-links {
+  margin-top: 1.5rem;
+}
